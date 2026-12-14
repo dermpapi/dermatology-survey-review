@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Browse the 70-item dermatology residency survey working draft for discussion at Grand Rounds.">
+<title>Dermatology Residency Survey | Faculty Review</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#231e21;background:#faf8f7;line-height:1.52;--red:#8c182d;--soft:#f6e9ed;--line:#eadfe2}
+*{box-sizing:border-box} body{margin:0} header{border-top:6px solid var(--red);background:white;border-bottom:1px solid var(--line)} .wrap{max-width:56rem;margin:auto;padding:1.2rem 1.35rem} .name{font-size:.9rem;font-weight:750;color:var(--red)} h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.06;letter-spacing:-.038em;margin:.45rem 0 .7rem} .intro{max-width:42rem;margin:.5rem 0;color:#4b4246}.tools{display:grid;grid-template-columns:1fr minmax(12rem,17rem);gap:.8rem;background:#fff;border:1px solid var(--line);padding:.9rem;border-radius:.8rem}.field{display:grid;gap:.28rem;font-size:.91rem;font-weight:750} input,select{font:inherit;font-weight:500;width:100%;padding:.63rem .7rem;color:#231e21;background:#fff;border:1px solid #baadb2;border-radius:.38rem} :focus-visible{outline:3px solid #a54257;outline-offset:3px} #results{font-size:.91rem;color:#65585e;margin:1rem 0 .55rem} h2{font-size:1.05rem;color:var(--red);margin:1.4rem 0 .5rem} details{background:#fff;border:1px solid var(--line);border-radius:.62rem;margin:0 0 .52rem} summary{cursor:pointer;display:grid;grid-template-columns:3.05rem 1fr 1rem;gap:.4rem;align-items:baseline;padding:.85rem 1rem;font-weight:680;list-style:none} summary::-webkit-details-marker{display:none} summary:after{content:'+';font-size:1.15rem;color:var(--red);font-weight:700} details[open] summary:after{content:'−'} .qn{color:var(--red);font-variant-numeric:tabular-nums} .content{padding:.05rem 1rem .85rem 4.45rem;color:#392e33} .content p{white-space:pre-line;margin:.4rem 0} .grid{margin:.5rem 0 0;overflow:auto;max-width:100%} table{font-size:.91rem;border-collapse:collapse;width:100%} td,th{padding:.45rem .5rem;border:1px solid var(--line);vertical-align:top;white-space:pre-line} th{text-align:left;background:var(--soft)} li{margin:.2rem 0} footer{color:#61545a;font-size:.9rem;border-top:1px solid var(--line);margin-top:1.2rem} @media(max-width:560px){.wrap{padding:1.05rem .85rem}.tools{grid-template-columns:1fr} summary{grid-template-columns:2.55rem 1fr .95rem; padding:.75rem .7rem}.content{padding:.05rem .75rem .75rem}}
+[hidden]{display:none!important}
+#survey-tools{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.85rem 0 .55rem}
+#results{margin:0}
+#reset{font:inherit;font-size:.88rem;color:var(--red);background:#fff;border:1px solid #c8a6ad;border-radius:.4rem;padding:.4rem .7rem;cursor:pointer}
+#selection-status{font-size:.88rem;color:var(--red);margin:.25rem 0}
+#selection-status:empty{display:none}
+.choices{min-width:0;border:0;margin:.45rem 0;padding:0;display:grid;gap:.32rem}
+.choices legend{font-weight:700;padding:0;margin-bottom:.25rem}
+.choice{display:flex;align-items:flex-start;gap:.7rem;padding:.34rem .5rem;border-radius:.38rem;cursor:pointer}
+.choice:hover,.choice:has(input:checked){background:var(--soft)}
+.choice input{width:1.1rem;height:1.1rem;flex:0 0 1.1rem;margin:.18rem 0 0;accent-color:var(--red);cursor:pointer}
+.entry{max-width:25rem;margin:.45rem 0}
+.choice-detail{padding-left:2.35rem;margin-bottom:.3rem}
+.matrix{display:grid;gap:.48rem;margin:.65rem 0}
+.matrix>.choices,.matrix-complex{border:1px solid var(--line);border-radius:.45rem;padding:.48rem .6rem;margin:.2rem 0}
+.matrix h3{font-size:1rem;margin:.25rem 0;color:#3d282e}
+.matrix>.choices legend{padding:0 .25rem}
+</style></head>
+<body>
+<header><div class="wrap"><div class="name">WashU Dermatology Grand Rounds</div><h1>Try the draft survey</h1><p class="intro">Browse all 70 questions. As you review, consider which clinics or affiliate experiences are missing and which questions would be hard to answer across sites.</p><p class="intro"><strong>Practice copy for faculty discussion.</strong> Try the answer controls with invented details. Your selections stay on this page and clear when you reload.</p></div></header>
+<main class="wrap"><div class="tools"><label class="field">Find a question<input id="query" type="search" placeholder="Search by term or question number"></label><label class="field">Survey domain<select id="domain"><option value="">All domains</option></select></label></div><div id="survey-tools"><p id="results" role="status"></p><button id="reset" type="button">Clear practice answers</button></div><p id="selection-status" role="status"></p><div id="survey"></div></main>
+<footer><div class="wrap">Faculty review copy of the 70-item working questionnaire.</div></footer>
+<script type="application/json" id="data">{"sections": ["Eligibility and program context", "Clinical structure and settings", "Clinical and subspecialty experiences", "Didactic curriculum and teaching", "Procedures and cosmetic training", "Electives, research, and career development", "Evaluation and assessment", "Closing reflections"], "questions": [{"number": 1, "title": "Are you the PD, APD, or their designee and familiar with this program’s curriculum and policies? Select one.", "section": "Eligibility and program context", "blocks": [{"text": "☐  Yes  ☐  No (end survey)"}]}, {"number": 2, "title": "Program name and study invitation code. Enter the official name; copy the code from the invitation if one was provided.", "section": "Eligibility and program context", "blocks": [{"text": "Program name: ______________________________________________\nInvitation code (if provided): _______________________________"}]}, {"number": 3, "title": "What is your role? Select one.", "section": "Eligibility and program context", "blocks": [{"text": "☐  Program director (PD)  ☐  Assistant or associate program director (APD)  ☐  Designated faculty member  ☐  Designated program coordinator  ☐  Designated chief resident"}]}, {"number": 4, "title": "How many residents are in each training year? Enter a number.", "section": "Eligibility and program context", "blocks": [{"text": "PGY-2: ________     PGY-3: ________     PGY-4: ________"}]}, {"number": 5, "title": "Which description best fits your program? Select one.", "section": "Eligibility and program context", "blocks": [{"text": "☐  University-based  ☐  University-affiliated community  ☐  Community-based  ☐  Military  ☐  Other"}]}, {"number": 6, "title": "Which fellowships are affiliated with the department or residency program? Select all that apply; “None” is exclusive.", "section": "Eligibility and program context", "blocks": [{"text": "☐ Dermatopathology  ☐ Micrographic Surgery and Dermatologic Oncology  ☐ Pediatric Dermatology"}, {"text": "☐ Other dermatology-related fellowship: __________  ☐ None"}]}, {"number": 7, "title": "Do residents train at each type of site? Select one per row. If both required and elective, select required.", "section": "Clinical structure and settings", "blocks": [{"text": "University or flagship site\n☐ Required rotation  ☐ Elective rotation  ☐ Not used for training"}, {"text": "Community hospital or practice\n☐ Required rotation  ☐ Elective rotation  ☐ Not used for training"}, {"text": "Veterans Affairs (VA) site\n☐ Required rotation  ☐ Elective rotation  ☐ Not used for training"}, {"text": "County or safety-net hospital\n☐ Required rotation  ☐ Elective rotation  ☐ Not used for training"}, {"text": "Federally qualified health center or free clinic\n☐ Required rotation  ☐ Elective rotation  ☐ Not used for training"}]}, {"number": 8, "title": "If residents train at a VA site, which activities are included? Select all. If no VA site is used, skip this item.", "section": "Clinical structure and settings", "blocks": [{"text": "☐ Medical dermatology clinic  ☐ Dermatologic surgery or procedures  ☐ Inpatient or emergency department consultations  ☐ Teledermatology  ☐ Dermatopathology  ☐ Other: __________"}]}, {"number": 9, "title": "How many clinic half-days per week are scheduled during required outpatient rotations? Enter each year.", "section": "Clinical structure and settings", "blocks": [{"text": "Typical outpatient week (0–10); exclude inpatient-only and elective weeks."}, {"text": "PGY-2:   ____"}, {"text": "PGY-3:   ____"}, {"text": "PGY-4:   ____"}]}, {"number": 10, "title": "For each training year in general clinic, select one expected time per patient and one usual patient volume per half-day.", "section": "Clinical structure and settings", "blocks": [{"text": "Count time per patient even when multiple patients share a scheduling slot."}, {"table": [["Year", "Expected minutes per patient", "Usual patients per half-day"], ["PGY-2", "☐ >30  ☐ 21–30  ☐ 16–20  ☐ 11–15  ☐ ≤10  ☐ No set pace", "☐ 0–5  ☐ 6–10  ☐ 11–15  ☐ 16–20  ☐ >20"], ["PGY-3", "☐ >30  ☐ 21–30  ☐ 16–20  ☐ 11–15  ☐ ≤10  ☐ No set pace", "☐ 0–5  ☐ 6–10  ☐ 11–15  ☐ 16–20  ☐ >20"], ["PGY-4", "☐ >30  ☐ 21–30  ☐ 16–20  ☐ 11–15  ☐ ≤10  ☐ No set pace", "☐ 0–5  ☐ 6–10  ☐ 11–15  ☐ 16–20  ☐ >20"]]}]}, {"number": 11, "title": "Which outpatient inbox duties occur during required rotations? Select all; “No routine inbox work” is exclusive.", "section": "Clinical structure and settings", "blocks": [{"text": "☐ Entire assigned clinic or attending inbox, including patients not seen  ☐ Messages for patients the resident saw  ☐ No routine inbox work  ☐ Other: __________"}]}, {"number": 12, "title": "How are weekday inpatient and emergency department consults assigned? Select one.", "section": "Clinical structure and settings", "blocks": [{"text": "☐ One resident or team covers multiple hospitals  ☐ Separate residents or teams cover different hospitals  ☐ Both arrangements are used  ☐ No routine resident consult assignment"}, {"text": "For programs with multiple daytime consult assignments, answer for the most common assignment. Count the consults handled by one resident or team across its sites; do not sum separately staffed teams or after-hours call."}]}, {"number": 13, "title": "How many new inpatient or emergency department consults does this resident or team usually handle on a weekday? Select one.", "section": "Clinical structure and settings", "blocks": [{"text": "☐ 0  ☐ 1–3  ☐ 4–6  ☐ 7–9  ☐ 10 or more"}, {"text": "The next items cover after-hours call. Answer for the on-call resident, whose duties may differ from daytime consults."}]}, {"number": 14, "title": "How is after-hours dermatology call usually assigned? Select one pattern and one frequency. If no resident call, skip frequency and Q15.", "section": "Clinical structure and settings", "blocks": [{"text": "Pattern: ☐ Single night  ☐ Weekend  ☐ Week-long block  ☐ Other: ______  ☐ No resident call\nFrequency per resident when assigned: ☐ Weekly  ☐ Every 2–3 weeks  ☐ Every 4–5 weeks  ☐ Every 6–8 weeks  ☐ Less often  ☐ Varies by year"}]}, {"number": 15, "title": "What duties do on-call residents cover? Select all that apply.", "section": "Clinical structure and settings", "blocks": [{"text": "☐ Inpatient dermatology consultations"}, {"text": "☐ Emergency department consultations"}, {"text": "☐ Hospital transfer requests"}, {"text": "☐ Calls from rural or community clinicians"}, {"text": "☐ Outpatient clinic calls on nights or weekends"}, {"text": "☐ Postoperative, procedure, or biopsy concerns (such as bleeding or pain)"}, {"text": "☐ Other after-hours duties (specify): ______________________________"}]}, {"number": 16, "title": "Can residents attend a dedicated clinic or rotation in each area? Select all sites per row; “No dedicated experience” is exclusive.", "section": "Clinical and subspecialty experiences", "blocks": [{"table": [["Specialty area", "Program site", "Affiliate site", "No dedicated experience"], ["Pediatric dermatology", "☐", "☐", "☐"], ["Dermatologic surgery", "☐", "☐", "☐"], ["Mohs surgery", "☐", "☐", "☐"], ["Complex medical dermatology", "☐", "☐", "☐"], ["Patch testing", "☐", "☐", "☐"], ["Hidradenitis suppurativa", "☐", "☐", "☐"], ["Hair disorders", "☐", "☐", "☐"], ["Nail disorders", "☐", "☐", "☐"], ["Vulvar dermatology", "☐", "☐", "☐"], ["Autoimmune or connective tissue disease", "☐", "☐", "☐"], ["Immunobullous disease", "☐", "☐", "☐"], ["Cutaneous oncology", "☐", "☐", "☐"], ["Melanoma", "☐", "☐", "☐"], ["Cutaneous T-cell lymphoma (CTCL)", "☐", "☐", "☐"], ["Supportive oncodermatology", "☐", "☐", "☐"], ["Itch/dysesthesia", "☐", "☐", "☐"], ["Genetics or genodermatoses", "☐", "☐", "☐"], ["Skin of color", "☐", "☐", "☐"], ["LGBTQ+ health", "☐", "☐", "☐"], ["HIV-associated skin disease", "☐", "☐", "☐"]]}, {"text": "For Q17–19, mark all clinical routes used. ‘Dedicated’ is a focused clinic or rotation; ‘integrated’ means supervised care in routine clinics without a separate rotation. ‘No clinical training’ is exclusive."}, {"text": "17–19. How is clinical training provided in each area? Select all that apply per row."}]}, {"number": 17, "title": "Dermoscopy", "section": "Clinical and subspecialty experiences", "blocks": [{"options": ["Dedicated clinic / rotation", "Integrated into clinics", "No clinical training"]}]}, {"number": 18, "title": "Phototherapy", "section": "Clinical and subspecialty experiences", "blocks": [{"options": ["Dedicated clinic / rotation", "Integrated into clinics", "No clinical training"]}]}, {"number": 19, "title": "Teledermatology", "section": "Clinical and subspecialty experiences", "blocks": [{"options": ["Dedicated clinic / rotation", "Integrated into clinics", "No clinical training"]}, {"text": "Does teledermatology training include dermoscopy or image-review cases?  ☐ Yes  ☐ No"}]}, {"number": 20, "title": "Which structured interprofessional activities are included? Select all; exclude routine staffing.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Joint clinic with another health profession  ☐ Scheduled teaching with another health profession  ☐ Team-based case conference or project  ☐ None"}]}, {"number": 21, "title": "If teledermatology is included in training, which formats are used? Select all. Otherwise, skip this item.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Store-and-forward review  ☐ Live video visits  ☐ Other: __________"}, {"text": "Include required pediatric training in general clinics, specialty clinics, and inpatient care."}]}, {"number": 22, "title": "Where is required pediatric training delivered? Select all.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ General dermatology clinics that see children  ☐ Dedicated pediatric dermatology clinic at a regular site  ☐ Affiliated pediatric clinic or children’s hospital  ☐ Pediatric inpatient or emergency consultations  ☐ Other: __________"}, {"text": "Report continuity clinic frequency and scheduling by year."}]}, {"number": 23, "title": "How often is continuity clinic scheduled in each training year? Select one per year.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "PGY-2  ☐ Weekly  ☐ Every 2 weeks  ☐ Monthly  ☐ Less often\nPGY-3  ☐ Weekly  ☐ Every 2 weeks  ☐ Monthly  ☐ Less often\nPGY-4  ☐ Weekly  ☐ Every 2 weeks  ☐ Monthly  ☐ Less often"}]}, {"number": 24, "title": "How is continuity clinic usually scheduled? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Dedicated recurring clinic session  ☐ Integrated into general clinic sessions  ☐ Both"}]}, {"number": 25, "title": "Who usually supervises continuity clinic? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ One regular preceptor ☐ Program Director  ☐ Rotating faculty  ☐ Varies by site or year"}, {"text": "Report clinical dermatopathology scheduling and residents’ role at sign-out. Lectures are covered under didactics."}]}, {"number": 26, "title": "How is required clinical dermatopathology scheduled? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Dedicated rotation or block  ☐ Longitudinal sign-out sessions  ☐ Both"}]}, {"number": 27, "title": "How do residents join faculty sign-out? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ In person  ☐ Live virtual  ☐ Both in person and live virtual"}]}, {"number": 28, "title": "What do residents usually do at faculty sign-out? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Previews slides and presents an interpretation  ☐ Previews slides and discusses cases without presenting  ☐ Discusses cases without previewing  ☐ Primarily observes"}]}, {"number": 29, "title": "Is grossing or specimen preparation part of dermatopathology training? Select one.", "section": "Clinical and subspecialty experiences", "blocks": [{"text": "☐ Required for all  ☐ Program-arranged elective  ☐ Not offered through the program"}]}, {"number": 30, "title": "How many half-days per week are protected for didactics? Count morning or afternoon blocks; exclude patient care. Select one.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  None  ☐  Less than one half-day  ☐  One half-day  ☐  Two half-days  ☐  Three half-days  ☐  Four or more half-days"}]}, {"number": 31, "title": "Are any didactics scheduled before or after clinic sessions? Select all; “Neither” is exclusive.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  Before scheduled clinics  ☐  After scheduled clinics  ☐  Neither"}]}, {"number": 32, "title": "How often are residents pulled from protected didactics for clinical work? Select one.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  Never  ☐  Rarely  ☐  Sometimes  ☐  Often"}]}, {"number": 33, "title": "Outside didactics, how many half-days per week are reserved for academic or administrative work, with no scheduled patient care or routine clinical reassignment? Select one. If none, skip the next item.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  None  ☐  Less than one half-day  ☐  One half-day  ☐  Two half-days  ☐  Three or more half-days"}]}, {"number": 34, "title": "If this separate block is offered, how may residents use it? Select all.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  Research or scholarship  ☐  Independent study or board preparation  ☐  Administrative tasks (including inbox)  ☐  Other: __________"}, {"text": "Count stand-alone sessions and those within a larger curriculum."}]}, {"number": 35, "title": "How often are these teaching activities scheduled? Select one per row.", "section": "Didactic curriculum and teaching", "blocks": [{"table": [["Activity", "Weekly", "Every 2 wk", "Monthly", "Less often", "Ad hoc", "None"], ["Core conferences"], ["Core lectures / textbook curriculum", "☐", "☐", "☐", "☐", "☐", "☐"], ["Grand rounds", "☐", "☐", "☐", "☐", "☐", "☐"], ["Dermatopathology lectures", "☐", "☐", "☐", "☐", "☐", "☐"], ["Dermatopathology unknowns", "☐", "☐", "☐", "☐", "☐", "☐"], ["Journal club", "☐", "☐", "☐", "☐", "☐", "☐"], ["Board review", "☐", "☐", "☐", "☐", "☐", "☐"], ["Clinical case conferences"], ["Surgery conference", "☐", "☐", "☐", "☐", "☐", "☐"], ["Morbidity and mortality conference", "☐", "☐", "☐", "☐", "☐", "☐"], ["Tumor board", "☐", "☐", "☐", "☐", "☐", "☐"], ["Skills and applied teaching"], ["Dermoscopy teaching", "☐", "☐", "☐", "☐", "☐", "☐"], ["Residents-as-teachers session", "☐", "☐", "☐", "☐", "☐", "☐"], ["Procedural skills lab (including cadaver/anatomy)", "☐", "☐", "☐", "☐", "☐", "☐"]]}]}, {"number": 36, "title": "Which teaching formats are used? Select all.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐ In person  ☐ Live virtual  ☐ Recorded or asynchronous"}, {"text": "Count any scheduled lecture or session, including within a larger curriculum. Do not count clinical teaching alone."}]}, {"number": 37, "title": "Who leads most scheduled didactic sessions in a typical month? Select one.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐ Faculty   ☐ Residents   ☐ Fellows   ☐ Faculty and trainees usually lead together   ☐ Varies with no predominant model   ☐ No scheduled sessions   ☐ Unsure"}]}, {"number": 38, "title": "Is each topic covered in a scheduled lecture or session? Select one per row.", "section": "Didactic curriculum and teaching", "blocks": [{"table": [["Topic", "Yes", "No"], ["Patient safety and quality improvement", "☐", "☐"], ["Health equity", "☐", "☐"], ["Skin of color", "☐", "☐"], ["LGBTQ+ health", "☐", "☐"], ["Ethics", "☐", "☐"], ["Professionalism", "☐", "☐"], ["Billing and coding", "☐", "☐"], ["Practice management and finance", "☐", "☐"], ["Career development", "☐", "☐"], ["Research methods or scholarly writing", "☐", "☐"], ["Cosmetic procedures", "☐", "☐"], ["Phototherapy", "☐", "☐"], ["Teledermatology", "☐", "☐"], ["Health policy", "☐", "☐"], ["Depression screening in dermatology patients", "☐", "☐"]]}, {"text": "The next questions ask how new residents are oriented."}]}, {"number": 39, "title": "How is orientation delivered? Select all that apply. If you select protected sessions, enter the number of scheduled days without clinical duties below. “No scheduled sessions” is exclusive.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐ Protected sessions without clinical duties  ☐ Scheduled sessions alongside clinical duties  ☐ No scheduled sessions (clinical onboarding only)"}, {"text": "______ days"}, {"text": "The next questions ask about board preparation, digital learning resources, and use of artificial intelligence."}]}, {"number": 40, "title": "Which board-preparation supports does the program provide? Select all; “None” is exclusive.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐ Faculty-led board review  ☐ Program-provided question bank  ☐ Practice tests or mock examinations  ☐ Additional board-specific study time  ☐ Commercial course or subscription support  ☐ None beyond self-directed study"}]}, {"number": 41, "title": "Are residents released from scheduled clinical duties to sit for ABD CORE exams? Exclude time for studying. Select one.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐ Yes, by program policy   ☐ Arranged case by case   ☐ No release provided   ☐ Unsure"}]}, {"number": 42, "title": "Which digital learning resources are available? Select all; “None” is exclusive.", "section": "Didactic curriculum and teaching", "blocks": [{"text": "☐  Departmental slide scanner  ☐  Curated departmental digital library  ☐  External digital library  ☐  None"}]}, {"number": 43, "title": "During this academic year, what structured dermatology education is available to nurse practitioners or physician assistants who work with residents at your program or affiliated training sites?", "section": "Didactic curriculum and teaching", "blocks": [{"text": "Select one per row. Count department- or site-arranged opportunities. If no nurse practitioner or physician assistant works with residents at these sites, select “Not applicable” in both rows. Exclude informal teaching and routine staffing."}, {"table": [["Education opportunity", "Available", "Unavailable", "Not applicable", "Unsure"], ["Defined curriculum with learning goals and scheduled instruction", "☐", "☐", "☐", "☐"], ["Scheduled dermatology continuing medical education with credit", "☐", "☐", "☐", "☐"]]}]}, {"number": 44, "title": "During this academic year, how do residents use artificial intelligence (AI) tools supported by your program or an affiliated training site?", "section": "Didactic curriculum and teaching", "blocks": [{"text": "Select one per row. Count only site-approved tools for clinical use. If use varies, select Required use if any training activity requires it. Choose Unsure if availability or use is unclear. Examples include visit notes, study materials, and clinical decision support."}, {"table": [["Activity", "Required use", "Optional use", "Available, unused", "Unavailable", "Unsure"], ["Clinical documentation", "☐", "☐", "☐", "☐", "☐"], ["Resident education", "☐", "☐", "☐", "☐", "☐"], ["Patient care beyond documentation", "☐", "☐", "☐", "☐", "☐"]]}]}, {"number": 45, "title": "Where is required Mohs exposure delivered? Select all that apply.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Home faculty service  ☐ Visiting surgeon at a regular training site  ☐ Affiliated off-site rotation  ☐ Other formal arrangement: __________"}]}, {"number": 46, "title": "What is the usual role in Mohs surgery? Select one.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Observe  ☐ Assist with selected steps  ☐ Perform selected steps under supervision"}]}, {"number": 47, "title": "How is nail matrix biopsy taught? Select all; “No program-arranged training” is exclusive.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Observation  ☐ Supervised performance  ☐ Scheduled teaching or workshop  ☐ No program-arranged training"}]}, {"number": 48, "title": "At which training sites is a dedicated cosmetics clinic or service available? Select all; “None” is exclusive.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Program site  ☐ Affiliate site  ☐ None"}]}, {"number": 49, "title": "Where is supervised training arranged for each cosmetic procedure? Select all sites per row; “Not arranged” is exclusive.", "section": "Procedures and cosmetic training", "blocks": [{"table": [["Training", "Program site, core faculty", "Program site, visiting clinician", "Affiliate site", "Not arranged"], ["Laser or energy-based treatment", "☐", "☐", "☐", "☐"], ["Botulinum toxin", "☐", "☐", "☐", "☐"], ["Soft-tissue augmentation (fillers)", "☐", "☐", "☐", "☐"], ["Chemical peels", "☐", "☐", "☐", "☐"]]}]}, {"number": 50, "title": "Which laser or energy-based treatment types are available for supervised training? Select all; “None” is exclusive.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Vascular  ☐ Pigment  ☐ Hair removal  ☐ Ablative resurfacing  ☐ Nonablative resurfacing  ☐ Other: ______  ☐ None"}]}, {"number": 51, "title": "When does program-arranged cosmetic training occur? Select all; “Not arranged” is exclusive.", "section": "Procedures and cosmetic training", "blocks": [{"text": "☐ Regular clinic or rotation  ☐ Dedicated workshop  ☐ After-hours session  ☐ Other: ______  ☐ Not arranged"}]}, {"number": 52, "title": "How many elective weeks are available during PGY-2 through PGY-4? Enter 0 if none.", "section": "Electives, research, and career development", "blocks": [{"text": "Elective weeks: ______"}]}, {"number": 53, "title": "Can elective time be spent away from the program’s usual training sites? Select all allowed routes; “No” is exclusive. If allowed, enter the maximum total weeks.", "section": "Electives, research, and career development", "blocks": [{"text": "☐ Program-arranged away elective  ☐ Resident-proposed site with approval  ☐ No\nMaximum away time, if allowed: _____ weeks  ☐ No set maximum"}]}, {"number": 54, "title": "Which outputs can fulfill your program’s scholarly graduation requirement? Select all; “No scholarly output required” is exclusive.", "section": "Electives, research, and career development", "blocks": [{"text": "☐ Oral presentation  ☐ Poster presentation  ☐ Manuscript suitable for publication  ☐ Submitted manuscript  ☐ Accepted publication  ☐ Other: __________  ☐ No scholarly output required"}]}, {"number": 55, "title": "Over the three-year residency, which meeting activities are required at least once? Select all; “No required meeting” is exclusive. Do not count optional meetings.", "section": "Electives, research, and career development", "blocks": [{"text": "National meeting:  ☐ Attend  ☐ Present"}, {"text": "State or regional meeting:  ☐ Attend  ☐ Present"}, {"text": "Local or citywide meeting:  ☐ Attend  ☐ Present"}, {"text": "Institutional research meeting:  ☐ Attend  ☐ Present"}, {"text": "☐ No required meeting attendance or presentation"}]}, {"number": 56, "title": "Outside of special tracks, how does your program arrange faculty mentorship for residents? Select one.", "section": "Electives, research, and career development", "blocks": [{"text": "☐ Every resident has a designated faculty mentor   ☐ Formal faculty mentoring is available on an opt-in basis   ☐ Informal mentoring only   ☐ No usual mentoring arrangement   ☐ Unsure"}]}, {"number": 57, "title": "Are there formal tracks beyond the standard curriculum? A track has planned activities and mentorship. Select all; “No formal track” is exclusive.", "section": "Electives, research, and career development", "blocks": [{"text": "☐  Pediatric dermatology  ☐  Physician-scientist or research  ☐  Medical education  ☐  Community health or health equity (rural or urban)  ☐  Skin of color  ☐  Procedural or surgical  ☐  Other: ________  ☐  No formal track"}, {"text": "Count only roles assigned by the program under faculty oversight."}]}, {"number": 58, "title": "Where do senior residents supervise junior residents as an assigned part of training? Select all; “No assigned role” is exclusive.", "section": "Electives, research, and career development", "blocks": [{"text": "☐ Outpatient clinics  ☐ Daytime consults  ☐ After-hours call  ☐ Procedures  ☐ Scheduled teaching  ☐ Other: __________  ☐ No assigned role"}, {"text": "Report moonlighting eligibility."}]}, {"number": 59, "title": "Is moonlighting permitted? Select one. If not permitted or unrestricted, skip the next item.", "section": "Electives, research, and career development", "blocks": [{"text": "☐  No  ☐  Yes with restrictions  ☐  Yes without additional program restrictions"}]}, {"number": 60, "title": "If restricted, which rules govern moonlighting? Select all.", "section": "Electives, research, and career development", "blocks": [{"text": "☐ Minimum training year  ☐ Exam score or academic standing  ☐ Program director approval  ☐ Clinical milestone or performance review  ☐ Duty-hour limits  ☐ Other: __________"}]}, {"number": 61, "title": "How is readiness checked during orientation? Select all; “None” is exclusive.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Pretest  ☐ Posttest  ☐ Observed clinical or procedural checklist  ☐ None"}]}, {"number": 62, "title": "Which exam results does leadership review? Select all; “None” is exclusive.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ BASIC score or percentile  ☐ BASIC content-area results  ☐ CORE pass or attempt status  ☐ CORE module percentile  ☐ APPLIED program result, if available  ☐ None"}]}, {"number": 63, "title": "How does exam performance trigger academic support? Select one.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Set score or pass threshold  ☐ Case-by-case review  ☐ No defined trigger"}]}, {"number": 64, "title": "If exam performance prompts support, what may follow? Select all; “None” is exclusive.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Advising or study plan  ☐ Targeted teaching  ☐ Reassessment  ☐ CCC or formal remediation  ☐ None"}]}, {"number": 65, "title": "Beyond ACGME minimums, which additional graduation requirements does your program set? Select all; “None” is exclusive.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Quality-improvement project  ☐ Morbidity and mortality presentation  ☐ Higher clinical volume  ☐ Higher procedure counts  ☐ Other: __________  ☐ None"}]}, {"number": 66, "title": "What informs formal resident evaluations? Select all that apply.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Direct faculty observation  ☐ Procedure-specific assessments  ☐ ACGME Milestones or CCC review\n☐ Case or procedure logs  ☐ Exam performance  ☐ Multisource feedback\n☐ Written criteria or checklists  ☐ Scholarly progress  ☐ Senior-resident supervision of junior residents  ☐ Other: __________"}]}, {"number": 67, "title": "Is faculty feedback on resident teaching structured? Select one.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Required  ☐ Optional structured feedback  ☐ Ad hoc only  ☐ None"}]}, {"number": 68, "title": "How often are procedure case logs reviewed? Select one.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ At least semiannually  ☐ Less often  ☐ Not routinely reviewed"}]}, {"number": 69, "title": "How are professionalism concerns addressed? Select all.", "section": "Evaluation and assessment", "blocks": [{"text": "☐ Coaching  ☐ Written improvement plan  ☐ CCC review  ☐ Formal remediation  ☐ Other: ______"}]}, {"number": 70, "title": "In your view, which features matter most to a strong dermatology residency program? Choose up to three, whether or not your program currently offers them.", "section": "Closing reflections", "blocks": [{"text": "☐ High clinical volume  ☐ Broad case mix  ☐ Graduated autonomy  ☐ Protected didactics\n☐ Protected study time  ☐ Subspecialty clinic access  ☐ Procedural experience\n☐ Continuity clinic  ☐ Faculty teaching or mentorship  ☐ Research opportunities\n☐ Supportive learning environment  ☐ Other: __________"}, {"text": "Thank you. Select Submit to send your responses. Questions: cmarco@wustl.edu."}]}]}</script>
+<script>
+const {questions, sections} = JSON.parse(document.getElementById('data').textContent);
+const selector = document.getElementById('domain');
+const search = document.getElementById('query');
+const output = document.getElementById('survey');
+const status = document.getElementById('results');
+const messages = document.getElementById('selection-status');
+const selections = new Map();
+const entries = new Map();
+const expanded = new Set();
+const multipleQuestions = new Set([6,8,11,15,16,17,18,19,20,21,22,31,34,36,39,40,42,45,47,48,49,50,51,53,54,55,57,58,60,61,62,64,65,66,69,70]);
+const fullQuestionGroups = new Set([6,15,55,66,70]);
+const exclusiveText = /^(?:none\b|neither\b|no routine inbox work\b|no dedicated experience\b|no clinical training\b|no scheduled sessions\b|no program-arranged training\b|not arranged\b|no scholarly output required\b|no required meeting\b|no formal track\b|no assigned role\b|no$)/i;
+
+function append(parent, tag, content, className) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (content !== undefined) node.textContent = content;
+  parent.append(node);
+  return node;
+}
+
+function splitChoices(text) {
+  const [lead, ...items] = text.split('☐');
+  return [lead.trim().replace(/:$/, ''), items.map(item => item.trim()).filter(Boolean)];
+}
+
+function selected(group) {
+  if (!selections.has(group)) selections.set(group, new Set());
+  return selections.get(group);
+}
+
+function field(container, label, key, numeric = false, placeholder = '') {
+  const wrapper = append(container, 'label', undefined, 'field entry');
+  append(wrapper,'span',label);
+  const input = append(wrapper, 'input');
+  input.type = numeric ? 'number' : 'text';
+  if (numeric) input.min = 0;
+  input.autocomplete = 'off';
+  input.placeholder = placeholder;
+  input.value = entries.get(key) ?? '';
+  input.addEventListener('input', () => entries.set(key, input.value));
+}
+
+function choose(container, raw, group, key, multi, label = raw, limit = 0) {
+  const wrapper = append(container, 'label', undefined, 'choice');
+  const input = append(wrapper, 'input');
+  const blank = raw.match(/_{2,}/);
+  const cleanLabel = label.replace(/_{2,}/g, '').replace(/:\s*$/, '').trim();
+  input.type = multi ? 'checkbox' : 'radio';
+  input.name = group;
+  input.value = key;
+  input.dataset.exclusive = String(exclusiveText.test(cleanLabel));
+  input.checked = selected(group).has(key);
+  append(wrapper, 'span', cleanLabel);
+  const detail = blank ? append(container, 'div', undefined, 'choice-detail') : null;
+  if (detail) {
+    field(detail, cleanLabel + ' (specify)', key, false, 'Practice entry');
+    detail.hidden = !input.checked;
+  }
+  input.addEventListener('change', () => {
+    const previous = selected(group);
+    const controls = [...output.querySelectorAll('input[name="' + group + '"]')];
+    if (!multi) {
+      previous.clear();
+    } else if (input.checked && input.dataset.exclusive === 'true') {
+      previous.clear();
+    } else if (input.checked) {
+      controls.filter(control => control.dataset.exclusive === 'true')
+        .forEach(control => previous.delete(control.value));
+      if (limit && previous.size >= limit) {
+        input.checked = false;
+        messages.textContent = 'Choose up to ' + limit + ' options.';
+        return;
+      }
+    }
+    if (input.checked) previous.add(key);
+    else previous.delete(key);
+    messages.textContent = '';
+    for (const control of controls) {
+      control.checked = previous.has(control.value);
+      const extra = control.closest('label').nextElementSibling;
+      if (extra?.classList.contains('choice-detail')) extra.hidden = !control.checked;
+    }
+  });
+}
+
+function choiceGroup(container, items, group, keyPrefix, multi, title = '', limit = 0) {
+  const fieldset = append(container, 'fieldset', undefined, 'choices');
+  if (title) append(fieldset, 'legend', title);
+  items.forEach((item, index) => choose(fieldset, item, group, keyPrefix + '-' + index, multi, item, limit));
+}
+
+function renderMatrix(container, rows, key, number) {
+  const [headers, ...body] = rows;
+  const grid = append(container, 'div', undefined, 'matrix');
+  for (const [rowIndex, row] of body.entries()) {
+    if (row.length === 1) {
+      append(grid, 'h3', row[0]);
+      continue;
+    }
+    const rowTitle = row[0];
+    const rowKey = key + '-r' + rowIndex;
+    if (row.slice(1).every(cell => cell.trim() === '☐')) {
+      choiceGroup(grid, headers.slice(1), rowKey, rowKey, multipleQuestions.has(number), rowTitle);
+    } else {
+      const rowPanel = append(grid, 'div', undefined, 'matrix-complex');
+      append(rowPanel, 'h3', rowTitle);
+      row.slice(1).forEach((cell, index) => {
+        const subKey = rowKey + '-c' + index;
+        const [, items] = splitChoices(cell);
+        if (items.length) choiceGroup(rowPanel, items, subKey, subKey, false, headers[index + 1]);
+        else append(rowPanel, 'p', cell);
+      });
+    }
+  }
+}
+
+function renderText(container, block, q, key, questionKey) {
+  if (q.number === 2) {
+    append(container,'p','Use invented details to try these fields.');
+    field(container, 'Practice program name', key + '-name', false, 'Example program');
+    field(container, 'Practice invitation code', key + '-code', false, 'Example code');
+    return;
+  }
+  if (q.number === 70 && block.text?.startsWith('Thank you. Select Submit')) {
+    return;
+  }
+  if (block.options) {
+    choiceGroup(container, block.options, key, key, multipleQuestions.has(q.number));
+    return;
+  }
+  const text = block.text;
+  if (!text.includes('☐') && !/_{2,}/.test(text)) {
+    append(container, 'p', text);
+    return;
+  }
+  const lines = text.split('\n');
+  const groupedByLine = [14,23,53].includes(q.number);
+  const fieldsOnly = q.number === 4;
+  const groups = groupedByLine || fieldsOnly ? lines.flatMap(line => fieldsOnly ? line.split(/\s+(?=PGY-)/) : [line]) : [lines.join(' ')];
+  groups.forEach((line, index) => {
+    const [intro, items] = splitChoices(line);
+    const itemKey = key + '-g' + index;
+    let label = intro;
+    if (intro.includes('_')) {
+      const numeric = [4,9,39,52,53].includes(q.number);
+      label = intro.replace(/_{2,}/g,'').replace(/:\s*$/,'').trim();
+      field(container, label || 'Practice entry', itemKey + '-text', numeric);
+    }
+    if (items.length) {
+      const group = fullQuestionGroups.has(q.number) || (q.number === 53 && index === 0) ? questionKey : itemKey;
+      const multi = multipleQuestions.has(q.number) && !(q.number === 19 || q.number === 53 && index > 0);
+      choiceGroup(container, items, group, itemKey, multi, intro.includes('_') ? '' : label, q.number === 70 ? 3 : 0);
+    }
+  });
+}
+
+for (const section of sections) {
+  const count = questions.filter(question => question.section === section).length;
+  append(selector, 'option', section + ' (' + count + ')').value = section;
+}
+
+function render() {
+  const text = search.value.trim().toLowerCase();
+  const queryNumber = text.match(/^(?:q\s*)?(\d+)$/);
+  const filtered = questions.filter(q => (!selector.value || selector.value === q.section) &&
+    (queryNumber ? q.number === Number(queryNumber[1]) :
+      (q.title + ' ' + q.section + ' ' + JSON.stringify(q.blocks)).toLowerCase().includes(text)));
+  status.textContent = filtered.length + ' of 70 questions';
+  output.replaceChildren();
+  for (const section of sections) {
+    const list = filtered.filter(q => q.section === section);
+    if (!list.length) continue;
+    append(output, 'h2', section);
+    for (const q of list) {
+      const questionKey = 'q-' + q.number;
+      const details = append(output,'details');
+      details.id = questionKey;
+      const head = append(details,'summary');
+      append(head,'span','Q' + q.number,'qn');
+      append(head,'span',q.title);
+      const content = append(details,'div',undefined,'content');
+      let populated = false;
+      function fillQuestion() {
+        if (populated) return;
+        q.blocks.forEach((block,index) => {
+          const key = questionKey + '-b' + index;
+          if (block.table) renderMatrix(content, block.table, key, q.number);
+          else renderText(content, block, q, key, questionKey);
+        });
+        populated = true;
+      }
+      details.addEventListener('toggle', () => {
+        if (details.open) {
+          fillQuestion();
+          expanded.add(q.number);
+        } else expanded.delete(q.number);
+      });
+      if (expanded.has(q.number) || queryNumber || location.hash === '#' + questionKey) {
+        details.open = true;
+        fillQuestion();
+      }
+    }
+  }
+}
+
+search.addEventListener('input',render);
+selector.addEventListener('change',render);
+document.getElementById('reset').addEventListener('click', () => {
+  selections.clear();
+  entries.clear();
+  render();
+  messages.textContent = 'Practice answers cleared.';
+});
+render();
+if (/^#q-\d+$/.test(location.hash)) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body></html>
